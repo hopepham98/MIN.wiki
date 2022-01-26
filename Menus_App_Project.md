@@ -1,4 +1,4 @@
-# MIN
+# :sparkles: MIN :sparkles:
 
 ## :gem: What problem(s) does this app solve? (Agendas)
 
