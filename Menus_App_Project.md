@@ -10,4 +10,15 @@ The personas are business owners and/or managers, especially small businesses, r
 
 ## :gem: Considering your problem and personas, so far, what single User Story might best help describe your app? (User Stories) 
 
+*
+
 ## :gem: If your app was a character or persona, what are feeling words you'd want associated with that "person" by people that knew it? (Brand)
+
+* Inspired 
+* Passionate 
+* Encouraged
+* Reflective
+* Grounded
+* Refreshed
+* Engaged
+* Trusting
