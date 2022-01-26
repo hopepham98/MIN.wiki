@@ -1,4 +1,4 @@
-# Title
+# MIN
 
 ## :gem: What problem(s) does this app solve? (Agendas)
 
