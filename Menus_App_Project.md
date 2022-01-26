@@ -21,4 +21,4 @@ The personas are business owners and/or managers, especially small businesses, r
 * Grounded
 * Refreshed
 * Engaged
-* Trusting
+* Fulfilled
