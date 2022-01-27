@@ -1,0 +1,1 @@
+# :sparkles: MIN Brand Notes :sparkles:
