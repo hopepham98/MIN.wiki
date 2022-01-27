@@ -1,6 +1,6 @@
 # :sparkles: MIN :sparkles:
 
-## :gem: About
+## :gem: About [link text](files/path/to/file "About")
 
 ## :gem: App Agendas
 
