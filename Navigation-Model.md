@@ -1,0 +1,1 @@
+# :sparkles: MIN Navigation Model :sparkles:
