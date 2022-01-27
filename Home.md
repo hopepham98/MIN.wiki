@@ -1,4 +1,4 @@
-# :sparkles: MIN :sparkles:
+# :sparkles: MIN Table of Contents :sparkles:
 
 ## :gem: About 
 
