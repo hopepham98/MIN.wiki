@@ -12,6 +12,8 @@
 
 ## :gem: Navigation Model
 
+## :gem: Problem Solved
+
 ## :gem: Persona(s) Models
 
 ## :gem: User Stories
