@@ -1,0 +1,1 @@
+# :sparkles: MIN Data Types :sparkles:
