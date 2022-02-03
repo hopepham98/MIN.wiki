@@ -1,1 +1,0 @@
-# :sparkles: MIN Architecture as Navigation Diagram :sparkles:
