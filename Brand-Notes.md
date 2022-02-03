@@ -1,4 +1,4 @@
-## :gem: Feeling words associated with the brand.
+## 💎 Feeling Words
 
  * Inspired 
  * Passionate 
