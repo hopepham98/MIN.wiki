@@ -12,7 +12,7 @@
 
 ## :gem: Navigation Model
 
-## :gem: Solution Solved
+## :gem: Solution 
 
 ## :gem: Persona(s) Models
 
