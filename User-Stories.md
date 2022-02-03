@@ -1,6 +1,7 @@
 :gem: Our User Types for this app include:
 
 * NewBusiness/ManagerUser
+
 * CustomerUser
 
 
