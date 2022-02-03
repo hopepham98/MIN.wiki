@@ -1,6 +1,6 @@
-## :gem: Carmen Hall
+## 💎 Carmen Hall
 
-## :gem: Betty M. Holliday
+## 💎 Betty M. Holliday
 
 
 
