@@ -8,11 +8,11 @@
 ## 💎 NewBusiness/ManagerUser Stories
 |As a | I want to | so that I can|
 |-|-|-|
-| NewBusiness/Manager  |    create and design with ease and confidence  | deliver the best experience for my customers|
+| NewBusiness/Manager  |    create and design with ease and confidence  | deliver the best experience for my customers.|
 
 
 ## 💎 CustomerUser Stories
 |As a | I want to | so that I can|
 |-|-|-|
-| CustomerUser | have efficient customer service and order with ease  | have a better memorable experience that feels more personalized toward me|
+| CustomerUser | have efficient customer service and order with ease  | have a better memorable experience that feels more personalized toward me.|
 
