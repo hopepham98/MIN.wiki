@@ -1,1 +1,3 @@
-User Type
+## NewBusiness/ManagerUser
+
+## CustomerUser
