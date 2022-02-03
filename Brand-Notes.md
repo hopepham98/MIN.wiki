@@ -1,6 +1,6 @@
 # :sparkles: MIN Brand Notes :sparkles:
 
-## :gem: If your app was a character or persona, what are feeling words you'd want associated with that "person" by people that knew it? (Brand)
+## :gem: Feeling words associated with the brand.
 
  * Inspired 
  * Passionate 
