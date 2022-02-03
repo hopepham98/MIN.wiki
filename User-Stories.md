@@ -13,5 +13,5 @@
 ## 💎 CustomerUser Stories
 |As a | I want to | so that I can|
 |-|-|-|
-| CustomerUser | have efficient customer service and order with ease  | the experience is more memorable and feels more personalized toward me.|
+| CustomerUser | have efficient customer service and order with ease  | have a better memorable experience that feels more personalized toward me.|
 
