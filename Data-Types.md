@@ -1,1 +1,1 @@
-# :sparkles: MIN Data Types :sparkles:
+# 💎 MIN Data Types
