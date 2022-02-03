@@ -1,8 +1,7 @@
-### :gem: Our User Types for this app include:
+:gem: Our User Types for this app include:
 
 * NewBusiness/ManagerUser
 * CustomerUser
-
 
 
 ## 💎 NewBusiness/ManagerUser Stories
