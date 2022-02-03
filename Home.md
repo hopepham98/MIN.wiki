@@ -16,5 +16,5 @@
 
 ## :gem: Persona(s) Models
 
-## :gem: User Stories
+## :gem: User Stories & Type
 
