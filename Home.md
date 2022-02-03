@@ -1,20 +1,7 @@
-# :sparkles: MIN Table of Contents :sparkles:
+### :sparkles: Welcome to MIN Wiki! :sparkles:
 
-## :gem: About 
-
-## :gem: App Agendas
-
-## :gem: App Architecture as Navigatiion Diagram
-
-## :gem: Brand Notes
-
-## :gem: Data Model
-
-## :gem: Navigation Model
-
-## :gem: Solution 
-
-## :gem: Persona(s) Models
+***
+This is an app made by AppGyver that will allow users to create their own menus to use for their business. 
 
 ## :gem: User Stories & Type
 
