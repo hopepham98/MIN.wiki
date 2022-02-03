@@ -1,0 +1,1 @@
+# :sparkles: MAP Solution Mode :sparkles:
