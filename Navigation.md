@@ -5,8 +5,6 @@
 ### AppPage: Create Edit Item
 
 ## 💎 BusinessManager
-### AppPage: Create New Account
-### AppPage: Create New Menu
 ### AppPage: Create Edit Menu
 ### AppPage: Create Edit Item
 
