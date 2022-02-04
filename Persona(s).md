@@ -21,12 +21,9 @@
 |Mobile Apps Skill|:star::star:|
 |Social Network Skill|:star::star::star:|
 
-### Needs
+### Needs & Wants
 * New resources that are affordable and can be self-managed. He also wants to obtain tangible results to improve his business.
 * 
-
-### Wants
-*
 
 ### Values
 *
