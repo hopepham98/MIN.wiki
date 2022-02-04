@@ -19,17 +19,21 @@
 |Mobile Apps Skill|:star::star::star:|
 |Social Network Skill|:star::star:|
 
-### Needs & Wants
+### Needs
 * New resources that are affordable and can be self-managed. He also wants to obtain tangible results to improve his business.
-* 
+* Customers' feedback and good ratings.
+
+### Wants
+* Find new partnerships to collaborate on generating new business ideas and get help with coming up with solutions on his projects.
+* Create a safe and comfortable environment for his customers.  
 
 ### Values
-*
-*
+* Customers' feedback and good ratings.
+* Time management and not wasting resources.
 
 ### Fears
-*
-*
+* Not financially stable.
+* Lacking new ideas.
 
 
 
@@ -78,8 +82,8 @@
 |-|-|
 |Age|22|
 |Residence| Austin, TX|
-|Education| Bachelors Degree (B.S)|
-|Occupation| Customer|
+|Education| Bachelors Degree (B.A)|
+|Occupation| Student|
 
 ### Comfort With Technology
 |||
