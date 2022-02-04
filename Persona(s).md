@@ -1,7 +1,7 @@
 ## 💎 Carmen Hall
 
 ### Bio
->Carmen just got started with his restaurant and always looking for ideas to improve his business. He often juggles many projects and priorities. Carmen appreciates help from his vendors and employees. When tackling something new, he prefers to do some research then consult an expert. He hopes to expand his restaurant and open up in some locations, but for now, he wants to take small steps and build a good reputation for his business's brand. 
+>Carmen just began with his restaurant and always looking for ideas to improve his business. He often juggles many projects and priorities. Carmen appreciates help from his vendors and employees. When tackling something new, he prefers to do some research then consult an expert. Carmen hopes to expand his restaurant and open up in some locations, but for now, he wants to take small steps and build a good reputation for his business's brand. As for his menu system, he has tried many physical copies of paper platforms, but ever since the pandemic, he had to adapt to the new environment, switching to QR codes that link to his business's website.   
 
 ### Demographics 
 |||
@@ -40,7 +40,7 @@
 ## 💎 Betty M. Holliday
 
 ### Bio
->Betty was a student that studied botany to become a florist who loved to travel and blog about her experiences. After graduation, she decided to apply for a position as a florist in a floral shop that does partnerships with event planning businesses and other customers. While working for a while, she eventually got promoted to a manager position. She oversees one of the business's locations and helps other employees with the flower arrangement for special events. She hopes to open her own floral business, but for now, she wants to build upon her portfolio and gain more knowledge on managing a business. 
+>Betty was a student that studied botany to become a florist. She loved to travel and blog about her experiences. After graduation, she decided to apply for a position as a florist in a midsize floral shop that does partnerships with event planning businesses and other customers. While working for a while, she eventually got promoted to a manager position. She oversees one of the business's locations and helps other employees with the flower arrangement for special events. The business uses whiteboard as one of their menus system since they like to rotate their flowers and special deals. They also have used brochures and their business's website to post their services, which she's in charge of organizing and rotating the flower and services. Betty hopes to open her own floral business, but for now, she wants to build upon her portfolio and gain more knowledge on managing a business. 
 
 
 ### Demographics 
@@ -61,20 +61,20 @@
 
 
 ### Needs
-* 
-*
+* Reliable resources are beneficial and provide ease of use. 
+* To improve conversion rates on the website with more relevant content.
 
 ### Wants
-* 
-*
+* Learn to establish and adjust strategies to meet business goals like an improvement on their website or menu systems.
+* To deliver efficient services and stay current with industry standards and trends. 
 
 ### Values
-*
-*
+* Improving and sustaining business customer brand loyalty.
+* Clear vision to achieve the business's goals. 
 
 ### Fears
-*
-*
+* Not staying in trend and laking reliable resources. 
+* Technology barrier and not able to update the contents promptly.
 
 
 
