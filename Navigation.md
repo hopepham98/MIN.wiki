@@ -1,3 +1,5 @@
-## 💎 NewBusiness/ManagerUser
+## 💎 BusinessOwner
+
+## 💎 BusinessManager
 
 ## 💎 CustomerUser
