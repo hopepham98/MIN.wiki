@@ -1,7 +1,7 @@
 ## 💎 Carmen Hall
 
 ### Bio
->Carmen just got started with his restaurant and always looking for ideas to improve his business. He often juggles many projects and priorities. Carmen appreciates help from his vendors and employees. When tackling something new, he prefers to do some research then consult an expert.
+>Carmen just got started with his restaurant and always looking for ideas to improve his business. He often juggles many projects and priorities. Carmen appreciates help from his vendors and employees. When tackling something new, he prefers to do some research then consult an expert. He hopes to expand his restaurant and open up in some locations, but for now, he wants to take small steps and build a good reputation for his business brand. 
 
 ### Demographics 
 |||
@@ -40,15 +40,16 @@
 ## 💎 Betty M. Holliday
 
 ### Bio
-> 
+>Betty was a student that studied botany to become a florist who loved to travel and blog about her experiences. After graduation, she decided to apply for a position as a florist in a floral shop that does partnerships with event planning businesses and other customers. While working for a while, she eventually got promoted to a manager position. She oversees one of the business's locations and helps other employees with the flower arrangement for special events. She hopes to open her own floral business, but for now, she wants to build upon her portfolio and gain more knowledge on managing a business. 
+
 
 ### Demographics 
 |||
 |-|-|
 |Age|26|
 |Residence| Los Angeles, CA|
-|Education| Bachelors Degree (B.F.A)|
-|Occupation| Bouquet Business Manager|
+|Education| Bachelors Degree (B.S)|
+|Occupation| Bouquet Business Manager & Florist|
 
 ### Comfort With Technology
 |||
@@ -58,7 +59,12 @@
 |Mobile Apps Skill|:star::star::star:|
 |Social Network Skill|:star::star::star:|
 
-### Needs & Wants
+
+### Needs
+*
+*
+
+### Wants
 * 
 *
 
@@ -93,7 +99,11 @@
 |Mobile Apps Skill|:star::star::star::star:|
 |Social Network Skill|:star::star::star::star:|
 
-### Needs & Wants
+### Needs
+*
+*
+
+### Wants
 * 
 *
 
