@@ -6,10 +6,10 @@
 ### Demographics 
 |||
 |-|-|
-|Age|31|
+|Age|32|
 |Residence| Chicago, IL|
-|Education|Bachelors Degree (B.S)|
-|Occupation|Restaurant Business Owner|
+|Education| Bachelors Degree (B.S)|
+|Occupation| Restaurant Business Owner|
 
 ### Comfort With Technology
 |||
@@ -42,9 +42,9 @@
 |||
 |-|-|
 |Age|26|
-|Residence| Los Angeles, CA |
-|Education|Bachelors Degree (B.F.A)|
-|Occupation|Bouquet Business Manager|
+|Residence| Los Angeles, CA|
+|Education| Bachelors Degree (B.F.A)|
+|Occupation| Bouquet Business Manager|
 
 ### Comfort With Technology
 |||
@@ -77,9 +77,9 @@
 |||
 |-|-|
 |Age|22|
-|Residence| Los Angeles, CA |
-|Education|Bachelors Degree (B.S)|
-|Occupation|Customer|
+|Residence| Austin, TX|
+|Education| Bachelors Degree (B.S)|
+|Occupation| Customer|
 
 ### Comfort With Technology
 |||
