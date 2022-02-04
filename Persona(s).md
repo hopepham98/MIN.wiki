@@ -41,7 +41,7 @@
 ### Demographics 
 |||
 |-|-|
-|Age|24|
+|Age|26|
 |Residence| Los Angeles, CA |
 |Education|Bachelors Degree (B.F.A)|
 |Occupation|Bouquet Business Manager|
@@ -51,7 +51,7 @@
 |-|-|
 |Internet Skill|:star::star:|
 |Software Skill|:star:|
-|Mobile Apps Skill|:star::star:|
+|Mobile Apps Skill|:star::star::star:|
 |Social Network Skill|:star::star::star:|
 
 ### Needs & Wants
@@ -66,5 +66,39 @@
 *
 *
 
+
+
+## 💎 Tai Weston
+
+### Bio
+> 
+
+### Demographics 
+|||
+|-|-|
+|Age|22|
+|Residence| Los Angeles, CA |
+|Education|Bachelors Degree (B.S)|
+|Occupation|Customer|
+
+### Comfort With Technology
+|||
+|-|-|
+|Internet Skill|:star::star::star:|
+|Software Skill|:star:|
+|Mobile Apps Skill|:star::star::star::star:|
+|Social Network Skill|:star::star::star::star:|
+
+### Needs & Wants
+* 
+*
+
+### Values
+*
+*
+
+### Fears
+*
+*
 
 
