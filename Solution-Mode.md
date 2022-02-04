@@ -1,1 +1,1 @@
-💎 
+💎 Business owners and managers should have the ability to create a menu with ease that's both attractive and useful for consumers will help promote the business and brand. 
