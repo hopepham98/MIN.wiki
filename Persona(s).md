@@ -1,7 +1,7 @@
 ## 💎 Carmen Hall
 
 ### Bio
->Carmen just got started with his restaurant and always looking for ideas to improve his business. He often juggles many projects and priorities. Carmen appreciates help from his vendors and employees. When tackling something new, he prefers to do some research then consult an expert. He hopes to expand his restaurant and open up in some locations, but for now, he wants to take small steps and build a good reputation for his business brand. 
+>Carmen just got started with his restaurant and always looking for ideas to improve his business. He often juggles many projects and priorities. Carmen appreciates help from his vendors and employees. When tackling something new, he prefers to do some research then consult an expert. He hopes to expand his restaurant and open up in some locations, but for now, he wants to take small steps and build a good reputation for his business's brand. 
 
 ### Demographics 
 |||
@@ -61,7 +61,7 @@
 
 
 ### Needs
-*
+* 
 *
 
 ### Wants
