@@ -19,11 +19,9 @@
 |Mobile Apps Skill|:star::star::star:|
 |Social Network Skill|:star::star:|
 
-### Needs
+### Needs & Wants
 * New resources that are affordable and can be self-managed. He also wants to obtain tangible results to improve his business.
 * Customers' feedback and good ratings.
-
-### Wants
 * Find new partnerships to collaborate on generating new business ideas and get help with coming up with solutions on his projects.
 * Create a safe and comfortable environment for his customers.  
 
@@ -60,11 +58,9 @@
 |Social Network Skill|:star::star::star:|
 
 
-### Needs
+### Needs & Wants
 * Reliable resources are beneficial and provide ease of use. 
 * To improve conversion rates on the website with more relevant content.
-
-### Wants
 * Learn to establish and adjust strategies to meet business goals like an improvement on their website or menu systems.
 * To deliver efficient services and stay current with industry standards and trends. 
 
@@ -99,20 +95,18 @@
 |Mobile Apps Skill|:star::star::star::star:|
 |Social Network Skill|:star::star::star::star:|
 
-### Needs
-*
-*
-
-### Wants
-* 
-*
+### Needs & Wants
+* Menus that are readable and user-friendly.
+* Reliability and security when interacting with menus and employees.
+* Good customer service and deliverable of goods or services.
+* A menu system that can meet both safety and accessibility features used remotely in restaurants or retail services.  
 
 ### Values
-*
-*
+* Good customer service.
+* Ease of use.
 
 ### Fears
-*
-*
+* A menu that's not readable and user-friendly.
+* Bad customer service.
 
 
