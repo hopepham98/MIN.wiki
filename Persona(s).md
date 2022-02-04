@@ -73,7 +73,7 @@
 * Clear vision to achieve the business's goals. 
 
 ### Fears
-* Not staying in trend and laking reliable resources. 
+* Not staying in trend and lacking reliable resources. 
 * Technology barrier and not able to update the contents promptly.
 
 
@@ -81,7 +81,7 @@
 ## 💎 Tai Weston
 
 ### Bio
-> 
+>Tai is a design student at the Art Institute of Austin; she likes to explore new restaurants around her town and stream video games on Twitch in her free time. When visiting her favorite or new restaurants, she enjoys using physical menus and interacting with the employees. After the pedantic, businesses adopted the new environment, using touchless menus to provide more security and safety to their customers. Tai doesn't mind the new systems, but sometimes it's frustrating since her vision is not the best, so she replies on her glasses, but doesn't like to wear them often because she doesn't like how they look on her and they have their problem. Also, some menus are not user-friendly and lack accessibility. She hopes to find better methods to gain the experience she just to had back in the old days, but now she relies on her phone's camera to zoom in on menus that display on the screen and remembers to wear her glasses. 
 
 ### Demographics 
 |||
