@@ -1,4 +1,4 @@
-## 💎 What the app should feel like:
+## 💎 Overall feeling of the app:
 
  * Inspired 
  * Passionate 
