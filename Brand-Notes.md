@@ -1,4 +1,4 @@
-## 💎 Feeling Words
+## 💎 What the app should feel like:
 
  * Inspired 
  * Passionate 
