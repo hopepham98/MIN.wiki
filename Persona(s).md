@@ -6,7 +6,7 @@
 ### Demographics 
 |||
 |-|-|
-|Age|26|
+|Age|31|
 |Residence| Chicago, IL|
 |Education|Bachelors Degree (B.S)|
 |Occupation|Restaurant Business Owner|
@@ -41,10 +41,10 @@
 ### Demographics 
 |||
 |-|-|
-|Age|34|
+|Age|24|
 |Residence| Los Angeles, CA |
 |Education|Bachelors Degree (B.F.A)|
-|Occupation|Bouquet Business Owner|
+|Occupation|Bouquet Business Manager|
 
 ### Comfort With Technology
 |||
