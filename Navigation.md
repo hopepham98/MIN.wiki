@@ -1,14 +1,17 @@
 ## 💎 BusinessOwner
 ### AppPage: Create New Account
 ### AppPage: Create New Menu
-### AppPage: Create Edit Menu
-### AppPage: Create Edit Item
+### AppPage: Create New Item/Service
+### AppPage: Edit Menu
+### AppPage: Edit Item/Service
 
 ## 💎 BusinessManager
-### AppPage: Create Edit Menu
-### AppPage: Create Edit Item
+### AppPage: Create New Item/Service
+### AppPage: Edit Menu
+### AppPage: Edit Item/Service
 
 ## 💎 CustomerUser
 ### AppPage: Create New Account
+### AppPage: Edit Account
 ### AppPage: View Restaurant Menu
 ### AppPage: View Retail Services Menu
