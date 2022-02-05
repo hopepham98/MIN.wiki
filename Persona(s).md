@@ -110,6 +110,6 @@
 
 ### Fears
 * A menu that's not readable and user-friendly.
-* Bad customer service.
+* Not having the best experience at her favorite restaurants or retail services.
 
 
