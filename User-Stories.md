@@ -2,7 +2,7 @@
 
 * BusinessOwner
 
-* BusinessManager
+* MenuManager
 
 * CustomerUser
 
@@ -15,12 +15,12 @@
 | BusinessOwner | have a resource that provides basic design adequate | have proper guidance when creating my menu(s).|
 
 
-## 💎 BusinessManager Stories
+## 💎 MenuManager Stories
 |As a | I want to | so that I can|
 |-|-|-|
-| BusinessManager | manage services and rotate items | deliver new services and items to the customers.|
-| BusinessManager | easily organize the menu(s) | provides customers with a fast and effortless experience.|
-| BusinessManager | monitor the services and items | maintain the company's finances. |
+| MenuManager | manage services and rotate items | deliver new services and items to the customers.|
+| MenuManager | easily organize the menu(s) | provides customers with a fast and effortless experience.|
+| MenuManager | monitor the services and items | maintain the company's finances. |
 
 
 ## 💎 CustomerUser Stories
