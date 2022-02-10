@@ -8,7 +8,7 @@
 ### AppPage: Edit Menu
 ### AppPage: Edit Item/Service
 
-## 💎 BusinessManager
+## 💎 MenuManager
 ### AppPage: Create New Item/Service
 ### AppPage: Edit Menu
 ### AppPage: Edit Item/Service
