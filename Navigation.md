@@ -12,6 +12,7 @@
 ### AppPage: Create New Item/Service
 ### AppPage: Edit Menu
 ### AppPage: Edit Item/Service
+### AppPage: Managing Menu Data 
 
 ## 💎 CustomerUser
 ### AppPage: View Restaurant Menu
