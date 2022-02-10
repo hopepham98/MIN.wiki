@@ -14,7 +14,5 @@
 ### AppPage: Edit Item/Service
 
 ## 💎 CustomerUser
-### AppPage: Create New Account
-### AppPage: Edit Account
 ### AppPage: View Restaurant Menu
 ### AppPage: View Retail Services Menu
