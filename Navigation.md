@@ -1,7 +1,7 @@
 ## 💎 BusinessOwner
 ### AppPage: Create New Account
 
-* App Sign-In/Sign-On page
+* App Sign-In/Sign-Up page
 * Input Personal Info
 * Input Business Info
 * Tap Sign-up Button
