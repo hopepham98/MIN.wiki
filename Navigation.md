@@ -64,11 +64,11 @@
 ### AppPage: View Restaurant Menu 
 
 * Customer See Menu In Restaurant or Online
-* If Menu Have QR Code Customer Scan with Phone
+* If Menu Have QR Code Customer Scan with Phone's Camera
 * If Customer Needs Accessible Aid. Tap On Accessible Icon To Get Accessible Features.
 
 ### AppPage: View Retail Services Menu
 
 * Customer See Menu In Restaurant or Online
-* If Menu Have QR Code Customer Scan with Phone
+* If Menu Have QR Code Customer Scan with Phone's Camera
 * If Customer Needs Accessible Aid. Tap On Accessible Icon To Get Accessible Features.
