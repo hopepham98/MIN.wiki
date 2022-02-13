@@ -1,3 +1,0 @@
-Ruber Duck
-
-Questions
