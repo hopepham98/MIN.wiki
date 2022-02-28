@@ -1,4 +1,4 @@
-💎 Questions [Week 3 2.12.22]
+## 💎 Questions [Week 3 2.12.22]
 
 
 [Tutorial: Intro to React – React (reactjs.org)](https://reactjs.org/tutorial/tutorial.html#setup-option-1-write-code-in-the-browser)
