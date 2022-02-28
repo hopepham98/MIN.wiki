@@ -9,3 +9,10 @@
 ## 💎 What's the app goal(s):
 
 >The app will provide essential and accessible resources for users to build digital menus for their business that assists and educates users on fundamental design knowledge to guide users to create their menus with ease. This app will allow business owners and managers to have an affordable option to create a better experience for their customers.
+
+## 💎 App's Features(s):
+
+- [x] Set up Sign-In page for users' authentication with Google Firebase. 
+- [ ] Set up Sign-Up page link to Google Firebase users' authentication. 
+- [ ] Set up Forgot Password page link to Google Firebase users' authentication. 
+- [ ] Set data with Google firebase for Project page to generate new menus and add items.  
