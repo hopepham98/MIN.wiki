@@ -15,4 +15,4 @@
 - [x] Set up Sign-In page for users' authentication with Google Firebase. 
 - [ ] Set up Sign-Up page link to Google Firebase users' authentication. 
 - [ ] Set up Forgot Password page link to Google Firebase users' authentication. 
-- [ ] Set data with Google firebase for Project page to generate new menus and add items.  
+- [ ] Set data with Google Firebase for Project page to generate new menus and add items.  
