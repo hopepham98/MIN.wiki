@@ -18,3 +18,10 @@
 - [ ] Set up data sets in Google Firestorm Database to store new menus and items.  
 - [ ] Link Google Firestorm Database to Project page to generate new menus and add items.  
 
+## 💎 App's Future Features(s):
+- [ ] Set up data sets in Google Firestorm Database to store menu templates on home app page.
+- [ ] Set up data sets in Google Firestorm Database to store account information.
+- [ ] Set up data sets in Google Firestorm Database to store setting information.
+
+
+
