@@ -15,6 +15,24 @@
 | BusinessOwner | have a resource that provides basic design adequate | have proper guidance when creating my menu(s).|
 
 
+### 💎 Tasks
+
+Active
+- [ ] Set up users' name to appear on Account page.
+- [ ] Link Google Firestorm Database to Project page to generate new menus and add items.  
+
+Completed
+- [x] Set up Sign-In page for users' authentication with Google Firebase. 
+- [x] Set up Sign-Up page link to Google Firebase users' authentication. 
+- [x] Set up data sets in Google Firestorm Database to store new menus and items.  
+
+Backlog
+- [ ] Set up data sets in Google Firestorm Database to store menu templates on home app page.
+- [ ] Set up data sets in Google Firestorm Database to store account information.
+- [ ] Set up data sets in Google Firestorm Database to store setting information.
+- [ ] Set up Forgot Password page link to Google Firebase users' authentication. 
+- [ ] Set up users' account image with "pick from library" function. 
+
 ## 💎 MenuManager Stories
 |As a | I want to | so that I can|
 |-|-|-|
