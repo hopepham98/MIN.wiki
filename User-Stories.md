@@ -32,6 +32,7 @@ Completed
 - [x] Set up Sign-In page for users' authentication with Google Firebase. 
 - [x] Set up Sign-Up page link to Google Firebase users' authentication. 
 - [x] Set up data sets in Google Firestorm Database to store new menus and items.  
+- [x] Set up sign out function. 
 
 Backlog
 - [ ] Set up data sets in Google Firestorm Database to store menu templates on home app page.
