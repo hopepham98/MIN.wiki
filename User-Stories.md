@@ -26,6 +26,7 @@
 Active
 - [ ] Set up users' name to appear on Account page.
 - [ ] Link Google Firestorm Database to Project page to generate new menus and add items.  
+- [ ] Set up item image with "pick from library" function when adding an item. 
 
 Completed
 - [x] Set up Sign-In page for users' authentication with Google Firebase. 
