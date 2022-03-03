@@ -14,6 +14,12 @@
 | BusinessOwner | create a new account | have a place to retain all the data of my services and items in one place.| 
 | BusinessOwner | have a resource that provides basic design adequate | have proper guidance when creating my menu(s).|
 
+## 💎 MenuManager Stories
+|As a | I want to | so that I can|
+|-|-|-|
+| MenuManager | manage services and rotate items | deliver new services and items to the customers.|
+| MenuManager | easily organize the menu(s) | provides customers with a fast and effortless experience.|
+| MenuManager | monitor the services and items | maintain the company's finances. |
 
 ### 💎 Tasks
 
@@ -33,13 +39,7 @@ Backlog
 - [ ] Set up Forgot Password page link to Google Firebase users' authentication. 
 - [ ] Set up users' account image with "pick from library" function. 
 
-## 💎 MenuManager Stories
-|As a | I want to | so that I can|
-|-|-|-|
-| MenuManager | manage services and rotate items | deliver new services and items to the customers.|
-| MenuManager | easily organize the menu(s) | provides customers with a fast and effortless experience.|
-| MenuManager | monitor the services and items | maintain the company's finances. |
-
+***
 
 ## 💎 CustomerUser Stories
 |As a | I want to | so that I can|
