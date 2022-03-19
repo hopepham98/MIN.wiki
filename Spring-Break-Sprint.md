@@ -13,11 +13,73 @@ That page should include a prioritized list of at least three not-yet-implemente
 |-|-|-|
 
 
+## 💎 Tasks
+
+### Active
+| Goal(s) | 
+| --------  | 
+|* |
+
+### Completed
+
+| Goal(s) | Step(s) |
+| --------  | -------- |
+|* |
+
+### Backlog
+
+| Future Idea(s) | 
+| -------- |
+|* |
+
+***
+
 # 💎 App Monitor
 |As a | I want to | so that I can|
 |-|-|-|
 
+## 💎 Tasks
+
+### Active
+| Goal(s) | 
+| --------  | 
+|* |
+
+### Completed
+
+| Goal(s) | Step(s) |
+| --------  | -------- |
+|* |
+
+### Backlog
+
+| Future Idea(s) | 
+| -------- |
+|* |
+
+***
 
 # 💎 App Designer
 |As a | I want to | so that I can|
 |-|-|-|
+
+## 💎 Tasks
+
+### Active
+| Goal(s) | 
+| --------  | 
+|* |
+
+### Completed
+
+| Goal(s) | Step(s) |
+| --------  | -------- |
+|* |
+
+### Backlog
+
+| Future Idea(s) | 
+| -------- |
+|* |
+
+***
