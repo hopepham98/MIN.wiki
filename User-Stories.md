@@ -6,14 +6,49 @@
 
 * CustomerUser
 
-# 💎 BusinessOwner Stories
+# 💎 BusinessOwner User Stories
 |As a | I want to | so that I can|
 |-|-|-|
-| BusinessOwner | create and design menu(s) with ease and confidence | deliver the best experience for my customers.|
+| BusinessOwner | click the sign up link on the sign in page | create a new membership account.| 
+| BusinessOwner | fill in my personal information | create a new membership account.| 
+| BusinessOwner | click the sign up button | have a place to retain all the data of my services and items in one place.| 
 | BusinessOwner | create a new account | have a place to retain all the data of my services and items in one place.| 
+
+| BusinessOwner | fill in my email and password on the sign on page | get access to my account.| 
+| BusinessOwner | click the sign in button | get access to my account.| 
+
+| BusinessOwner | have easy access to a page to create a new menu in the navigation menu | create and design menu(s) with ease and confidence.|
+| BusinessOwner | edit existing menus | create and design menu(s) with ease and confidence.|
+
+
+| BusinessOwner | add an image or logo for the menu in the project page | create and design menu(s) with ease and confidence.|
+| BusinessOwner | add a menu name in the project page | create and design menu(s) with ease and confidence.|
+| BusinessOwner | delete an item from the list | create and design menu(s) with ease and confidence.|
+| BusinessOwner | edit an item from the list | create and design menu(s) with ease and confidence.|
+| BusinessOwner | go back to the page in the navigation menu | create and design menu(s) with ease and confidence.|
+| BusinessOwner | save the menu onto the page in the navigation menu  | create and design menu(s) with ease and confidence.|
+| BusinessOwner | create QR codes the menu onto the page in the navigation menu  | create and design menu(s) with ease and confidence.|
+| BusinessOwner | delete the menu on the page in the navigation menu  | create and design menu(s) with ease and confidence.|
+| BusinessOwner | exciting the extract and share page. | have a place to retain all the data of my services and items in one place.| 
+
+
+
+| BusinessOwner | click on add an item button on the creating a new project pgae| create and design menu(s) with ease and confidence.|
+| BusinessOwner | add a item name for the item | create and design menu(s) with ease and confidence.|
+| BusinessOwner | click item price the project icon in the navigation menu | create and design menu(s) with ease and confidence.|
+| BusinessOwner | add a name for the item | create and design menu(s) with ease and confidence.|
+| BusinessOwner | add item description| create and design menu(s) with ease and confidence.|
+| BusinessOwner | add additional information | create and design menu(s) with ease and confidence.|
+| BusinessOwner | go back to the menu page | create and design menu(s) with ease and confidence.|
+
+
+
+
+
+| BusinessOwner | create and design menu(s) with ease and confidence | deliver the best experience for my customers.|
 | BusinessOwner | have a resource that provides basic design adequate | have proper guidance when creating my menu(s).|
 
-# 💎 MenuManager Stories
+# 💎 MenuManager User Stories
 |As a | I want to | so that I can|
 |-|-|-|
 | MenuManager | manage services and rotate items | deliver new services and items to the customers.|
@@ -44,12 +79,12 @@
 
 ***
 
-# 💎 CustomerUser Stories
+# 💎 Customer User Stories
 |As a | I want to | so that I can|
 |-|-|-|
-| CustomerUser | have efficient customer service | have a better memorable experience that feels more personalized toward me.|
-| CustomerUser | encounter a menu that's easily accessible | order with ease.|
-| CustomerUser | experience a simple and intuitive menu | explore new services and items more quickly. |
+| Customer User | have efficient customer service | have a better memorable experience that feels more personalized toward me.|
+| Customer User | encounter a menu that's easily accessible | order with ease.|
+| Customer User | experience a simple and intuitive menu | explore new services and items more quickly. |
 
 ### Active
 
