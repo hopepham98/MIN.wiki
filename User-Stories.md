@@ -29,7 +29,7 @@
 | BusinessOwner | create QR codes the menu onto the page in the navigation menu  | create and design menu(s) with ease and confidence.|
 | BusinessOwner | delete the menu on the page in the navigation menu  | create and design menu(s) with ease and confidence.|
 | BusinessOwner | exciting the extract and share page. | have a place to retain all the data of my services and items in one place.| 
-| BusinessOwner | click on add an item button on the creating a new project pgae| create and design menu(s) with ease and confidence.|
+| BusinessOwner | click on add an item button on the creating a new project page | create and design menu(s) with ease and confidence.|
 | BusinessOwner | add a item name for the item | create and design menu(s) with ease and confidence.|
 | BusinessOwner | click item price the project icon in the navigation menu | create and design menu(s) with ease and confidence.|
 | BusinessOwner | add a name for the item | create and design menu(s) with ease and confidence.|
@@ -50,21 +50,21 @@
 | MenuManager | delete an item from the list | create and design menu(s) with ease and confidence.|
 | MenuManager | edit an item from the list | create and design menu(s) with ease and confidence.|
 | MenuManager | go back to the page in the navigation menu | create and design menu(s) with ease and confidence.|
-| MenuManager | save the menu onto the page in the navigation menu  | create and design menu(s) with ease and confidence.|
-| MenuManager | create QR codes the menu onto the page in the navigation menu  | create and design menu(s) with ease and confidence.|
-| MenuManager | delete the menu on the page in the navigation menu  | create and design menu(s) with ease and confidence.|
-| MenuManager | exciting the extract and share page. | have a place to retain all the data of my services and items in one place.| 
-| MenuManager | click on add an item button on the creating a new project pgae| create and design menu(s) with ease and confidence.|
+| MenuManager | save the menu onto the page in the navigation menu | create and design menu(s) with ease and confidence.|
+| MenuManager | create QR codes the menu onto the page in the navigation menu | create and design menu(s) with ease and confidence.|
+| MenuManager | delete the menu on the page in the navigation menu | create and design menu(s) with ease and confidence.|
+| MenuManager | exciting the extract and share page | have a place to retain all the data of my services and items in one place.| 
+| MenuManager | click on add an item button on the creating a new project page | create and design menu(s) with ease and confidence.|
 | MenuManager | add a item name for the item | create and design menu(s) with ease and confidence.|
 | MenuManager | click item price the project icon in the navigation menu | create and design menu(s) with ease and confidence.|
 | MenuManager | add a name for the item | create and design menu(s) with ease and confidence.|
-| MenuManager | add item description| create and design menu(s) with ease and confidence.|
+| MenuManager | add item description | create and design menu(s) with ease and confidence.|
 | MenuManager | add additional information | create and design menu(s) with ease and confidence.|
 | MenuManager | go back to the menu page | create and design menu(s) with ease and confidence.|
 | MenuManager | save the item when done | create and design menu(s) with ease and confidence.|
 | MenuManager | manage services and rotate items | deliver new services and items to the customers.|
 | MenuManager | easily organize the menu(s) | provides customers with a fast and effortless experience.|
-| MenuManager | monitor the services and items | maintain the company's finances. |
+| MenuManager | monitor the services and items | maintain the company's finances.|
 
 ## 💎 Tasks
 
