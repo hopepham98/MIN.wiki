@@ -13,14 +13,10 @@
 | BusinessOwner | fill in my personal information | create a new membership account.| 
 | BusinessOwner | click the sign up button | have a place to retain all the data of my services and items in one place.| 
 | BusinessOwner | create a new account | have a place to retain all the data of my services and items in one place.| 
-
 | BusinessOwner | fill in my email and password on the sign on page | get access to my account.| 
 | BusinessOwner | click the sign in button | get access to my account.| 
-
 | BusinessOwner | have easy access to a page to create a new menu in the navigation menu | create and design menu(s) with ease and confidence.|
 | BusinessOwner | edit existing menus | create and design menu(s) with ease and confidence.|
-
-
 | BusinessOwner | add an image or logo for the menu in the project page | create and design menu(s) with ease and confidence.|
 | BusinessOwner | add a menu name in the project page | create and design menu(s) with ease and confidence.|
 | BusinessOwner | delete an item from the list | create and design menu(s) with ease and confidence.|
@@ -30,9 +26,6 @@
 | BusinessOwner | create QR codes the menu onto the page in the navigation menu  | create and design menu(s) with ease and confidence.|
 | BusinessOwner | delete the menu on the page in the navigation menu  | create and design menu(s) with ease and confidence.|
 | BusinessOwner | exciting the extract and share page. | have a place to retain all the data of my services and items in one place.| 
-
-
-
 | BusinessOwner | click on add an item button on the creating a new project pgae| create and design menu(s) with ease and confidence.|
 | BusinessOwner | add a item name for the item | create and design menu(s) with ease and confidence.|
 | BusinessOwner | click item price the project icon in the navigation menu | create and design menu(s) with ease and confidence.|
