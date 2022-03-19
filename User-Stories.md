@@ -43,7 +43,6 @@
 # 💎 MenuManager User Stories
 |As a | I want to | so that I can|
 |-|-|-|
-
 | MenuManager | edit existing menus | create and design menu(s) with ease and confidence.|
 | MenuManager | add an image or logo for the menu in the project page | create and design menu(s) with ease and confidence.|
 | MenuManager | add a menu name in the project page | create and design menu(s) with ease and confidence.|
