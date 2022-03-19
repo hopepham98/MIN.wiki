@@ -11,6 +11,7 @@ That page should include a prioritized list of at least three not-yet-implemente
 # 💎 New Entrepreneur
 |As a | I want to | so that I can|
 |-|-|-|
+|New Entrepreneur | create an account | so that I can|
 
 
 ## 💎 Tasks
