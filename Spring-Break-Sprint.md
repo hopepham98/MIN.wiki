@@ -9,10 +9,6 @@ That page should include a prioritized list of at least three not-yet-implemente
 * App Designer
 
 # 💎 New Entrepreneur
-|As a | I want to | so that I can|
-|-|-|-|
-|App Marketer|  | |
-
 
 ## 💎 Tasks
 
@@ -36,9 +32,6 @@ That page should include a prioritized list of at least three not-yet-implemente
 ***
 
 # 💎 App Monitor
-|As a | I want to | so that I can|
-|-|-|-|
-|App Monitter|  | |
 
 ## 💎 Tasks
 
@@ -62,9 +55,6 @@ That page should include a prioritized list of at least three not-yet-implemente
 ***
 
 # 💎 App Designer
-|As a | I want to | so that I can|
-|-|-|-|
-|App Designer|  | |
 
 ## 💎 Tasks
 
