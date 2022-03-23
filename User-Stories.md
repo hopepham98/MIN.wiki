@@ -70,7 +70,7 @@
 ### Active
 | Goal(s) | 
 | --------  | 
-|* Allow users to generate new menus menus. <br/> * Allow users to store menus in Project page.| 
+|* Allow users to generate new menus menus. <br/> * Allow users to generate new menus name. <br/> * Allow users to store menus in Project page.| 
 
 ### Completed
 
