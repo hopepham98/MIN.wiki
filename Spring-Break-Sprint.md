@@ -19,7 +19,7 @@ That page should include a prioritized list of at least three not-yet-implemente
 ### Active
 | Goal(s) | 
 | --------  | 
-|* |
+|* Add a name for menu <br> * Add image for menu </br>|
 
 ### Completed
 
@@ -31,7 +31,7 @@ That page should include a prioritized list of at least three not-yet-implemente
 
 | Future Idea(s) | 
 | -------- |
-|* |
+|* Test menu|
 
 ***
 
@@ -71,7 +71,7 @@ That page should include a prioritized list of at least three not-yet-implemente
 ### Active
 | Goal(s) | 
 | --------  | 
-|* |
+|*|
 
 ### Completed
 
@@ -83,6 +83,6 @@ That page should include a prioritized list of at least three not-yet-implemente
 
 | Future Idea(s) | 
 | -------- |
-|* |
+|* Design new menus  |
 
 ***
