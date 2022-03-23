@@ -8,7 +8,7 @@ That page should include a prioritized list of at least three not-yet-implemente
 
 * App Designer
 
-# 💎 App Marketer
+# 💎 New Entrepreneur
 |As a | I want to | so that I can|
 |-|-|-|
 |App Marketer|  | |
