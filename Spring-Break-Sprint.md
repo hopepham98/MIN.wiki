@@ -8,7 +8,7 @@ That page should include a prioritized list of at least three not-yet-implemente
 ### Active
 | Goal(s) | 
 | --------  | 
-|* Add a name for menu <br> * Add image for menu </br> <br> * Store new menu data </br> |
+|* Add a name for menu <br> * Add image for menu </br> <br> * Store new menu data on Project page </br> |
 
 ### Completed
 
