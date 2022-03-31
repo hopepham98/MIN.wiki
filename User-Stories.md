@@ -94,6 +94,7 @@
 |-|-|-|
 | Customer User | have efficient customer service | have a better memorable experience that feels more personalized toward me.|
 | Customer User | view the menu on screen | order with ease.|
+| Customer User | use the app to capture a QR code onto the phone's screen | order with ease. |
 | Customer User | view the items on screen| order with ease.|
 | Customer User | scan QR code with phone's camera | order with ease.|
 | Customer User | encounter a menu that's easily accessible | order with ease.|
@@ -102,6 +103,9 @@
 ### Active
 
 ### Completed
+| Goal(s) | Step(s) |
+| --------  | -------- |
+|Set up Anonymous Sign Up | 1. Activate Firebase Anonymous on Google Firebase.  <br /> 2. Turn on Anonymous option under Sign-in method on Google Firebase. <br/> 3. Connect Anonymous schema on Customer's button.| 
 
 ### Backlog
 | Future Idea(s) | 
