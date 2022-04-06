@@ -2,7 +2,6 @@ That page should include a prioritized list of at least three not-yet-implemente
 
 
 # 💎 BusinessOwner User Stories
-
 ## 💎 Tasks
 
 ### Active
@@ -16,6 +15,8 @@ That page should include a prioritized list of at least three not-yet-implemente
 ***
 
 # 💎 Customer User Stories
+## 💎 Tasks
+
 ### Active
 | Goal(s) | 
 | --------  | 
