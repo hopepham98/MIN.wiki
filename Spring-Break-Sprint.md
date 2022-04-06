@@ -8,16 +8,16 @@ That page should include a prioritized list of at least three not-yet-implemente
 ### Active
 | Goal(s) | 
 | --------  | 
-|* Add a name for menu <br> * Add image for menu </br> <br> * Store new menu data on Project page </br> |
+|-[x] Add a name for menu.
+-[x] Add image for menu.
+-[x] Store new menu data on Project page.
+-[ ] Store data on firebase backend.|
 
-### Completed
+***
 
-| Goal(s) | Step(s) |
-| --------  | -------- |
-|* |
-
-### Backlog
-
-| Future Idea(s) | 
-| -------- |
-|* Test menu|
+# 💎 Customer User Stories
+### Active
+| Goal(s) | 
+| --------  | 
+|-[x] Add anonymous login with firebase.
+-[x] Layout contents on customer page.|
