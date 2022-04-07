@@ -7,10 +7,10 @@ That page should include a prioritized list of at least three not-yet-implemente
 ### Active
 | Goal(s) | 
 | --------  | 
-|-[x] Add a name for menu.
--[x] Add image for menu.
--[x] Store new menu data on Project page.
--[ ] Store data on firebase backend.|
+|-[x] Allow add a name for menu.
+-[x] Allow add image for menu.
+-[x] Allow store new menu data on Project page.
+-[ ] Allow store data on firebase backend.|
 
 ***
 
@@ -21,5 +21,6 @@ That page should include a prioritized list of at least three not-yet-implemente
 | Goal(s) | 
 | --------  | 
 |-[x] Add anonymous login with firebase.
+-[x] Add sign out with firebase.
 -[x] Layout contents on customer page.
 -[ ] Add new page as launch screen with two button.|
