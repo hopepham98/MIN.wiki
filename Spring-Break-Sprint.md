@@ -23,4 +23,4 @@ That page should include a prioritized list of at least three not-yet-implemente
 |-[x] Add anonymous login with firebase.
 -[x] Add sign out with firebase.
 -[x] Layout contents on customer page.
--[ ] Add new page as launch screen with two button.|
+-[x] Add new page as launch screen with two button.|
