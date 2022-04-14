@@ -10,7 +10,7 @@ That page should include a prioritized list of at least three not-yet-implemente
 |-[x] Allow add a name for menu.
 -[x] Allow add image for menu.
 -[x] Allow store new menu data on Project page.
--[ ] Allow store data on firebase backend.|
+-[ ] Allow menu data store on firebase backend.|
 
 ***
 
