@@ -87,6 +87,12 @@
 | -------- |
 |* Set up item image with "pick from library" function when adding an item. <br/> * Set up data sets in Google Firestorm Database to store menu templates on home app page. <br/> * Set up data sets in Google Firestorm Database to store account information. <br/> * Set up data sets in Google Firestorm Database to store setting information. <br/> * Set up Forgot Password page link to Google Firebase users' authentication. <br/> * Set up users' account image with "pick from library" function.|
 
+### Tasks Tech
+
+| Future Idea(s) | 
+| -------- |
+|* Allow user to choose from default company account or create new company account during sign up process.|
+
 ***
 
 # 💎 Customer User Stories
